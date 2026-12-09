@@ -1,15 +1,15 @@
 /* Sito Già Pronto – foglio della pagina /privacy/ (la home e /e-commerce/ hanno il CSS inline) */
-@font-face{font-family:"Fraunces";src:url(fonts/fraunces.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope.woff2) format("woff2");font-weight:300 800;font-display:swap}
 @font-face{font-family:"Inter";src:url(fonts/inter.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--night:#090d1c;--line:rgba(160,180,255,.16);--ink:#f5eedf;--muted:#a9b0cb;--amber:#ffb84d}
+:root{--night:#0b0c0f;--line:rgba(255,255,255,.09);--ink:#f3f2ee;--muted:#9b9ea8;--amber:#dcb878}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--night)}
 body{margin:0;background:var(--night);color:var(--ink);font:400 17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--amber)}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
-h1,h2{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.02em;margin:0}
+h1,h2{font-family:"Manrope","Inter",sans-serif;font-weight:600;line-height:1.1;letter-spacing:-.035em;margin:0}
 p,li{color:var(--muted)}
 .wrap{width:min(1100px,100% - 40px);margin-inline:auto}
-.topbar{position:sticky;top:0;z-index:50;background:rgba(9,13,28,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(11,12,15,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font:600 1.2rem/1 "Fraunces",Georgia,serif;text-decoration:none;color:var(--ink)}
+.logo{font:700 1.08rem/1 "Manrope","Inter",sans-serif;text-decoration:none;color:var(--ink)}
