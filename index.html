@@ -113,17 +113,44 @@ h3{font-size:1.35rem;line-height:1.15;letter-spacing:-.02em}
 .rise>*:nth-child(2){animation-delay:.08s}.rise>*:nth-child(3){animation-delay:.16s}.rise>*:nth-child(4){animation-delay:.24s}.rise>*:nth-child(n+5){animation-delay:.32s}
 @keyframes sale{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 
-/* Telefono con l'esempio */
-.device{position:relative;width:min(300px,78vw);margin:clamp(40px,6vw,64px) auto 0;animation:sale 1s .3s var(--ease) both}
-.phone{position:relative;aspect-ratio:9/15;border-radius:38px 38px 0 0;background:#06164f;padding:8px 8px 0;box-shadow:0 0 0 1px rgba(154,254,255,.3),0 0 90px -10px rgba(0,204,255,.55)}
-.screen{position:relative;height:100%;border-radius:31px 31px 0 0;overflow:hidden;background:#000;container-type:size}
-.screen img{width:100%;height:auto;animation:scrollsite 10s ease-in-out infinite alternate;will-change:transform}
-@keyframes scrollsite{0%,18%{transform:translateY(0)}100%{transform:translateY(calc(-100% + 100cqh))}}
+/* Esempio di sito: finestra e telefono */
+.device{position:relative;width:min(860px,100%);margin:clamp(44px,6vw,72px) auto 0;animation:sale 1s .3s var(--ease) both;text-align:left}
+.win{border-radius:22px 22px 0 0;background:#fff;box-shadow:0 0 0 1px rgba(154,254,255,.35),0 40px 120px -30px rgba(0,204,255,.6);overflow:hidden}
+.win-bar{display:flex;align-items:center;gap:16px;padding:13px 18px;background:#eef6ff;border-bottom:1px solid #dbe8ff}
+.dots{display:flex;gap:6px}.dots i{width:10px;height:10px;border-radius:50%;background:#c3d3f7}
+.dots i:first-child{background:var(--royal)}.dots i:nth-child(2){background:var(--cyan)}
+.url{flex:1;max-width:340px;margin:0 auto;padding:7px 16px;border-radius:999px;background:#fff;color:var(--ink-2);font:500 .8rem/1 var(--f);text-align:center}
+.mk{color:var(--royal);background:linear-gradient(180deg,#f4ffff,#e0ffff)}
+.mk u{display:block;height:8px;border-radius:4px;background:#c9dcff;text-decoration:none}
+.mk small{display:block;font:700 .68rem/1 var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan-ink)}
+.mk strong{display:block;margin:12px 0 14px;font:700 2.5rem/1 var(--f);letter-spacing:-.04em}
+.mk p{display:grid;gap:8px;margin:0 0 20px}.mk p u:last-child{width:62%}
+.mk-nav{display:flex;align-items:center;justify-content:space-between;padding:16px 28px;background:#fff;font:700 .95rem/1 var(--f)}
+.mk-nav span{display:flex;align-items:center;gap:14px}.mk-nav u{width:44px;height:7px}
+.mk-nav em{padding:9px 14px;border-radius:9px;background:var(--royal);color:#fff;font:700 .7rem/1 var(--f);font-style:normal;letter-spacing:.05em;text-transform:uppercase}
+.mk-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:34px 28px 70px}
+.mk-btn{display:flex;gap:10px}
+.mk-btn span{display:inline-flex;align-items:center;gap:7px;padding:11px 16px;border-radius:10px;border:1.5px solid var(--royal);font:700 .72rem/1 var(--f);letter-spacing:.05em;text-transform:uppercase}
+.mk-btn .g{border-color:#1db954;background:#1db954;color:#fff}
+.mk-pic{display:grid;place-items:center;aspect-ratio:16/10;border-radius:18px;background:radial-gradient(120% 120% at 25% 15%,#0a4bff,#0132cc 60%,#011c93);color:var(--mint)}
+.mk-pic svg{width:34%;height:auto}
+.mk-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 28px 30px}
+.mk-row div{display:grid;justify-items:center;gap:10px;padding:18px 14px;border-radius:16px;background:#fff;box-shadow:0 12px 26px -18px rgba(1,50,204,.5);font:700 .85rem/1 var(--f)}
+.mk-row .ico{width:42px;height:42px;border-radius:14px}.mk-row .ico svg{width:21px;height:21px}
+.mk-row u{width:70%}
+.phone{position:absolute;right:-34px;bottom:0;width:212px;border-radius:30px 30px 0 0;padding:7px 7px 0;background:#06164f;box-shadow:0 0 0 1px rgba(154,254,255,.4),-24px 20px 60px -20px rgba(0,10,80,.75)}
+.phone .mk{border-radius:24px 24px 0 0;overflow:hidden;padding:0 14px 16px}
+.phone .mk-nav{margin:0 -14px 16px;padding:12px 14px;font-size:.72rem}.phone .mk-nav em{padding:7px 9px;font-size:.56rem}
+.phone small{font-size:.54rem}.phone strong{margin:8px 0 10px;font-size:1.5rem}
+.phone p{gap:6px;margin-bottom:12px}.phone u{height:6px}
+.phone .mk-btn{gap:6px;margin-bottom:12px}.phone .mk-btn span{padding:8px 9px;font-size:.54rem;border-radius:8px}
+.phone .mk-row{grid-template-columns:1fr 1fr;gap:8px;padding:12px 0 0}
+.phone .mk-row div{padding:11px 6px;gap:7px;font-size:.66rem;border-radius:12px}
+.phone .mk-row .ico{width:30px;height:30px;border-radius:10px}.phone .mk-row .ico svg{width:15px;height:15px}
 .chip{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;background:#fff;color:var(--royal);font:500 .9rem/1 var(--f);box-shadow:0 14px 30px -14px rgba(0,20,120,.8);white-space:nowrap}
 .chip i{width:9px;height:9px;border-radius:3px;background:var(--cyan)}
-.chip.c1{left:-34%;top:14%}
-.chip.c2{right:-46%;top:44%}
-.chip.c3{left:-40%;bottom:14%}
+.chip.c1{left:-46px;top:384px}
+.chip.c2{right:-34px;top:-19px}
 
 /* Striscia con le scritte a contorno */
 .marquee{position:relative;z-index:3;overflow:hidden;padding:22px 0;white-space:nowrap;font:700 clamp(1.5rem,3.4vw,2.6rem)/1 var(--f);letter-spacing:-.03em;background:linear-gradient(180deg,rgba(1,28,147,0),#011c93 40%);margin-top:-70px;padding-top:86px}
@@ -299,7 +326,7 @@ details p{padding:0 44px 22px 0}
   .cta .btn,.form-actions .btn{width:100%}
   .sub{flex-direction:column;align-items:flex-start;gap:8px}
   .chip{font-size:.78rem;padding:9px 13px}
-  .chip.c1{left:-12%}.chip.c2{right:-14%}.chip.c3{left:-10%}
+
   .sec[data-ghost]::before{top:.1em;font-size:4.4rem}
 }
 @media (min-width:760px){
@@ -328,6 +355,12 @@ details p{padding:0 44px 22px 0}
   .screen img,.marquee div,.rise>*,.device,.stage,.aurora i{animation:none}
   .js .rv{opacity:1;transform:none;transition:none}
   .btn:hover,.servizio:hover,.store:hover,a.card:hover{transform:none}
+}
+@media (max-width:820px){
+  .device{display:grid;justify-items:center;gap:10px;width:100%}
+  .win{display:none}
+  .phone{position:relative;right:auto;width:min(250px,70vw);margin-top:14px;box-shadow:0 0 0 1px rgba(154,254,255,.4),0 0 90px -10px rgba(0,204,255,.55)}
+  .chip{position:static}
 }
 </style>
 </head>
@@ -368,9 +401,39 @@ details p{padding:0 44px 22px 0}
       <div class="device" aria-hidden="true">
         <span class="chip c1"><i></i>Pronto in 48 ore</span>
         <span class="chip c2"><i></i>Scheda Google sistemata</span>
-        <span class="chip c3"><i></i>Si muove mentre scorrete</span>
+        <div class="win">
+          <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">ilvostronome.it</span></div>
+          <div class="mk">
+            <div class="mk-nav"><b>Il vostro nome</b><span><u></u><u></u><u></u><em>Chiama</em></span></div>
+            <div class="mk-hero">
+              <div>
+                <small>Officina · La vostra città</small>
+                <strong>Il vostro nome</strong>
+                <p><u></u><u></u></p>
+                <div class="mk-btn"><span class="g"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>WhatsApp</span><span>Chiama</span></div>
+              </div>
+              <div class="mk-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3.5 17.2a1.6 1.6 0 0 0 0 2.3l1 1a1.6 1.6 0 0 0 2.3 0l5.8-5.8a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.2-.6-.6-2.2z"/></svg></div>
+            </div>
+            <div class="mk-row">
+              <div><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span><b>Orari</b><u></u></div>
+              <div><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6.5h10M10 12h10M10 17.5h10M4 6.5l1.200 1.200 2-2.200M4 12l1.200 1.200 2-2.200M4 17.5l1.200 1.200 2-2.200"/></svg></span><b>Servizi</b><u></u></div>
+              <div><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span><b>Contatti</b><u></u></div>
+            </div>
+          </div>
+        </div>
         <div class="phone">
-          <div class="screen"><img src="assets/esempi/esempio-officina.webp" width="520" height="1040" alt="" fetchpriority="high"></div>
+          <div class="mk">
+            <div class="mk-nav"><b>Il vostro nome</b><span><em>Chiama</em></span></div>
+            <small>Officina · La vostra città</small>
+            <strong>Il vostro nome</strong>
+            <p><u></u><u></u></p>
+            <div class="mk-btn"><span class="g"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>WhatsApp</span><span>Chiama</span></div>
+            <div class="mk-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3.5 17.2a1.6 1.6 0 0 0 0 2.3l1 1a1.6 1.6 0 0 0 2.3 0l5.8-5.8a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.2-.6-.6-2.2z"/></svg></div>
+            <div class="mk-row">
+              <div><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span><b>Orari</b><u></u></div>
+              <div><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6.5h10M10 12h10M10 17.5h10M4 6.5l1.200 1.200 2-2.200M4 12l1.200 1.200 2-2.200M4 17.5l1.200 1.200 2-2.200"/></svg></span><b>Servizi</b><u></u></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
