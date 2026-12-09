@@ -132,30 +132,36 @@ h3{font-size:1.35rem;line-height:1.15;letter-spacing:-.02em}
 .marquee span::after{content:"";width:10px;height:10px;border-radius:2px;margin-left:34px;background:var(--cyan)}
 @keyframes marq{to{transform:translateX(-50%)}}
 
+/* Icone: sempre al centro del loro riquadro */
+.ico{display:grid;place-items:center;flex:none;width:60px;height:60px;border-radius:20px;background:radial-gradient(120% 120% at 30% 20%,#0a4bff,#0132cc 60%,#011c93);color:var(--mint);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 14px 26px -14px rgba(1,50,204,.9)}
+.ico svg{display:block;width:30px;height:30px}
+
 /* Numeri */
 .sec.facts{padding-block:clamp(44px,6vw,72px);background:var(--ice)}
 .nums{display:grid;gap:14px}
-.num{padding:24px 26px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow)}
+.num{display:grid;justify-items:center;text-align:center;padding:28px 24px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow)}
+.num .ico{margin-bottom:16px}
 .num b{display:block;font:700 clamp(3rem,7vw,4.6rem)/.95 var(--f);letter-spacing:-.05em;color:var(--royal)}
 .num b small{font-size:.4em;letter-spacing:-.01em;color:var(--cyan-ink)}
-.num span{display:block;margin-top:10px;color:var(--ink-2);font-weight:500}
+.num>span:not(.ico){display:block;margin-top:8px;max-width:22ch;color:var(--ink-2);font-weight:500}
 
 /* Schede bianche */
 .servizio,.store,.wa-card,.form-card{background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow)}
 .servizi-grid{display:grid;gap:18px;margin-top:22px}
 .servizio{position:relative;padding:clamp(24px,2.6vw,38px);display:flex;flex-direction:column;transition:transform .4s var(--ease)}
 .servizio:hover{transform:translateY(-4px)}
+.servizio .ico{margin-bottom:20px}
 .servizio h2{margin:0 0 14px;font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.02}
 .servizio p{margin:0 0 8px}
 .servizio .prezzo{margin:18px 0 26px}
 .servizio .prezzo b{font-weight:700;font-size:1.4rem;letter-spacing:-.03em;color:var(--cyan-ink)}
-.servizio .novita{align-self:flex-start;margin-bottom:14px;padding:8px 14px;border-radius:999px;background:var(--aqua);font:700 .78rem/1 var(--f);letter-spacing:.06em;text-transform:uppercase}
+.servizio{position:relative}.servizio .novita{position:absolute;top:clamp(26px,2.6vw,38px);right:clamp(22px,2.6vw,38px);padding:8px 14px;border-radius:999px;background:var(--aqua);font:700 .78rem/1 var(--f);letter-spacing:.06em;text-transform:uppercase}
 .servizio .btn{margin-top:auto;align-self:flex-start}
 
 /* Passi */
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
-.steps li{position:relative;padding:24px 24px 24px 84px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow);counter-increment:s}
-.steps li::before{content:counter(s);position:absolute;left:22px;top:20px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--royal);color:#fff;font:700 1rem/1 var(--f);box-shadow:0 10px 24px -14px rgba(1,50,204,.9)}
+.steps li{position:relative;display:grid;justify-items:center;align-content:start;text-align:center;gap:18px;padding:30px 24px 28px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow);counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--aqua);color:var(--royal);font:700 .95rem/1 var(--f)}
 .steps p{font-size:1.08rem;font-weight:500;max-width:34ch}
 .steps p b{font-weight:700}
 
@@ -216,6 +222,7 @@ a.card:hover{transform:translateY(-6px)}
 
 /* WhatsApp Business */
 .wa-card{padding:clamp(24px,4vw,44px)}
+.wa-card .ico{margin-bottom:18px}
 .wa-card h3{margin:18px 0 12px;font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:-.03em}
 .wa-card ul{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
 .wa-card li{padding:11px 18px;border-radius:999px;background:var(--aqua);font-weight:500;font-size:.95rem;line-height:1.25}
@@ -223,8 +230,8 @@ a.card:hover{transform:translateY(-6px)}
 
 /* Cosa facciamo (pagina e-commerce) */
 .work{display:grid;gap:18px}
-.work article{padding:clamp(22px,2.4vw,34px);background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow)}
-.work .ico{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;background:var(--royal);color:var(--mint);margin-bottom:20px}
+.work article{display:grid;justify-items:center;text-align:center;padding:clamp(26px,2.6vw,38px);background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow)}
+.work .ico{margin-bottom:20px}
 .work h3{margin-bottom:8px;font-size:1.5rem}
 .stats{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
 .stat{padding:14px 22px;border-radius:22px;background:rgba(255,255,255,.1);border:1px solid rgba(154,254,255,.3);text-align:left}
@@ -315,7 +322,6 @@ details p{padding:0 44px 22px 0}
 @media (min-width:1000px){
   .steps.four{grid-template-columns:repeat(4,1fr)}
   .steps.three{grid-template-columns:repeat(3,1fr)}
-  .steps.four li,.steps.three li{padding:84px 24px 26px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -378,9 +384,9 @@ details p{padding:0 44px 22px 0}
 
   <section class="sec facts" id="numeri">
     <div class="rv wrap nums">
-      <div class="num"><b>48<small> ore</small></b><span>e il sito è online</span></div>
-      <div class="num"><b>99<small> €</small></b><span>una volta sola</span></div>
-      <div class="num"><b>0<small> €</small></b><span>di anticipo: pagate solo quando è online e vi piace</span></div>
+      <div class="num"><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span><b>48<small> ore</small></b><span>e il sito è online</span></div>
+      <div class="num"><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 6.6a6.6 6.6 0 1 0 0 10.8M4.5 10.4h8.5M4.5 13.6h7.5"/></svg></span><b>99<small> €</small></b><span>una volta sola</span></div>
+      <div class="num"><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.8v5.6c0 4.3-2.9 7.6-7 9.6-4.1-2-7-5.3-7-9.6V5.800z"/><path d="M9 12l2.2 2.2 4-4.2"/></svg></span><b>0<small> €</small></b><span>di anticipo: pagate solo quando è online e vi piace</span></div>
     </div>
   </section>
 
@@ -389,6 +395,7 @@ details p{padding:0 44px 22px 0}
       <span class="eyebrow">I nostri servizi</span>
       <div class="rv servizi-grid">
         <article class="servizio">
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01M7 13h6M7 16h10"/></svg></span>
           <h2>Sito e scheda Google</h2>
           <p>Per officine, carrozzerie, gommisti, parrucchieri, ristoranti.</p>
           <p>Vi facciamo il sito, lo colleghiamo alla scheda Google e la rinnoviamo.</p>
@@ -397,6 +404,7 @@ details p{padding:0 44px 22px 0}
         </article>
         <article class="servizio">
           <span class="novita">Novità</span>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.4l2.3 10.5h9.7L19.5 7.5H6.4"/><circle cx="9.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg></span>
           <h2>Gestiamo il tuo e-commerce</h2>
           <p>Per chi vende online e vuole crescere.</p>
           <p>Schede, SEO, guide, fornitore, ordini e social: ci occupiamo noi di tutto.</p>
@@ -414,10 +422,10 @@ details p{padding:0 44px 22px 0}
       <span class="eyebrow">Come funziona</span>
       <h2 class="rv">In 4 passi, senza anticipi</h2>
       <ol class="rv steps four">
-        <li><p>Troviamo la vostra attività su Google e vi prepariamo il sito con il vostro nome, i servizi e le recensioni.</p></li>
-        <li><p>Ve lo mandiamo da guardare sul telefono.</p></li>
-        <li><p>Vi piace? Scrivete SÌ, ci mandate logo e qualche foto, e in 48 ore è online.</p></li>
-        <li><p>Pagate solo quando è online e vi piace.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></svg></span><p>Troviamo la vostra attività su Google e vi prepariamo il sito con il vostro nome, i servizi e le recensioni.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span><p>Ve lo mandiamo da guardare sul telefono.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9.5L4 20z"/><path d="M9 10.5l2 2 4-4"/></svg></span><p>Vi piace? Scrivete SÌ, ci mandate logo e qualche foto, e in 48 ore è online.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 14.5h3.5"/></svg></span><p>Pagate solo quando è online e vi piace.</p></li>
       </ol>
     </div>
   </section>
@@ -546,6 +554,7 @@ details p{padding:0 44px 22px 0}
       <span class="eyebrow">Automazioni WhatsApp</span>
       <h2 class="rv">WhatsApp per la vostra attività</h2>
       <div class="rv wa-card">
+        <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9.5L4 20z"/><path d="M8 9h8M8 12.5h5"/></svg></span>
         <span class="tag">Compreso con il sito</span>
         <h3>Risposte automatiche di WhatsApp Business</h3>
         <p>Insieme al sito vi sistemiamo anche WhatsApp Business: chi vi scrive riceve subito una risposta con orari, indirizzo e come chiedervi un preventivo.</p>

@@ -132,30 +132,36 @@ h3{font-size:1.35rem;line-height:1.15;letter-spacing:-.02em}
 .marquee span::after{content:"";width:10px;height:10px;border-radius:2px;margin-left:34px;background:var(--cyan)}
 @keyframes marq{to{transform:translateX(-50%)}}
 
+/* Icone: sempre al centro del loro riquadro */
+.ico{display:grid;place-items:center;flex:none;width:60px;height:60px;border-radius:20px;background:radial-gradient(120% 120% at 30% 20%,#0a4bff,#0132cc 60%,#011c93);color:var(--mint);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 14px 26px -14px rgba(1,50,204,.9)}
+.ico svg{display:block;width:30px;height:30px}
+
 /* Numeri */
 .sec.facts{padding-block:clamp(44px,6vw,72px);background:var(--ice)}
 .nums{display:grid;gap:14px}
-.num{padding:24px 26px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow)}
+.num{display:grid;justify-items:center;text-align:center;padding:28px 24px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow)}
+.num .ico{margin-bottom:16px}
 .num b{display:block;font:700 clamp(3rem,7vw,4.6rem)/.95 var(--f);letter-spacing:-.05em;color:var(--royal)}
 .num b small{font-size:.4em;letter-spacing:-.01em;color:var(--cyan-ink)}
-.num span{display:block;margin-top:10px;color:var(--ink-2);font-weight:500}
+.num>span:not(.ico){display:block;margin-top:8px;max-width:22ch;color:var(--ink-2);font-weight:500}
 
 /* Schede bianche */
 .servizio,.store,.wa-card,.form-card{background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow)}
 .servizi-grid{display:grid;gap:18px;margin-top:22px}
 .servizio{position:relative;padding:clamp(24px,2.6vw,38px);display:flex;flex-direction:column;transition:transform .4s var(--ease)}
 .servizio:hover{transform:translateY(-4px)}
+.servizio .ico{margin-bottom:20px}
 .servizio h2{margin:0 0 14px;font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.02}
 .servizio p{margin:0 0 8px}
 .servizio .prezzo{margin:18px 0 26px}
 .servizio .prezzo b{font-weight:700;font-size:1.4rem;letter-spacing:-.03em;color:var(--cyan-ink)}
-.servizio .novita{align-self:flex-start;margin-bottom:14px;padding:8px 14px;border-radius:999px;background:var(--aqua);font:700 .78rem/1 var(--f);letter-spacing:.06em;text-transform:uppercase}
+.servizio{position:relative}.servizio .novita{position:absolute;top:clamp(26px,2.6vw,38px);right:clamp(22px,2.6vw,38px);padding:8px 14px;border-radius:999px;background:var(--aqua);font:700 .78rem/1 var(--f);letter-spacing:.06em;text-transform:uppercase}
 .servizio .btn{margin-top:auto;align-self:flex-start}
 
 /* Passi */
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
-.steps li{position:relative;padding:24px 24px 24px 84px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow);counter-increment:s}
-.steps li::before{content:counter(s);position:absolute;left:22px;top:20px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--royal);color:#fff;font:700 1rem/1 var(--f);box-shadow:0 10px 24px -14px rgba(1,50,204,.9)}
+.steps li{position:relative;display:grid;justify-items:center;align-content:start;text-align:center;gap:18px;padding:30px 24px 28px;border-radius:22px;background:rgba(255,255,255,.7);box-shadow:var(--shadow);counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--aqua);color:var(--royal);font:700 .95rem/1 var(--f)}
 .steps p{font-size:1.08rem;font-weight:500;max-width:34ch}
 .steps p b{font-weight:700}
 
@@ -216,6 +222,7 @@ a.card:hover{transform:translateY(-6px)}
 
 /* WhatsApp Business */
 .wa-card{padding:clamp(24px,4vw,44px)}
+.wa-card .ico{margin-bottom:18px}
 .wa-card h3{margin:18px 0 12px;font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:-.03em}
 .wa-card ul{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
 .wa-card li{padding:11px 18px;border-radius:999px;background:var(--aqua);font-weight:500;font-size:.95rem;line-height:1.25}
@@ -223,8 +230,8 @@ a.card:hover{transform:translateY(-6px)}
 
 /* Cosa facciamo (pagina e-commerce) */
 .work{display:grid;gap:18px}
-.work article{padding:clamp(22px,2.4vw,34px);background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow)}
-.work .ico{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;background:var(--royal);color:var(--mint);margin-bottom:20px}
+.work article{display:grid;justify-items:center;text-align:center;padding:clamp(26px,2.6vw,38px);background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow)}
+.work .ico{margin-bottom:20px}
 .work h3{margin-bottom:8px;font-size:1.5rem}
 .stats{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
 .stat{padding:14px 22px;border-radius:22px;background:rgba(255,255,255,.1);border:1px solid rgba(154,254,255,.3);text-align:left}
@@ -315,7 +322,6 @@ details p{padding:0 44px 22px 0}
 @media (min-width:1000px){
   .steps.four{grid-template-columns:repeat(4,1fr)}
   .steps.three{grid-template-columns:repeat(3,1fr)}
-  .steps.four li,.steps.three li{padding:84px 24px 26px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -384,17 +390,17 @@ details p{padding:0 44px 22px 0}
       <h2 class="rv">Cosa facciamo noi</h2>
       <div class="rv work">
         <article>
-          <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg></div>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5l1.5-5.5h13L20 9.5M5 11.5V20h14v-8.5M9.5 20v-5h5v5"/><path d="M4 9.5a2.670 2.670 0 0 0 5.330 0 2.670 2.670 0 0 0 5.340 0 2.670 2.670 0 0 0 5.330 0"/></svg></span>
           <h3>Store e schede</h3>
           <p>Grafica, homepage e collezioni, schede prodotto con foto e descrizioni, versione da cellulare.</p>
         </article>
         <article>
-          <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M5 15l5-6 3 3 6-8"/><path d="M15 4h5v5"/></svg></div>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M5 15.5l5-5 3 3 6-7M15 6.5h4v4"/></svg></span>
           <h3>Crescita</h3>
           <p>SEO e guide per farvi trovare su Google, offerte ed email ai vostri clienti.</p>
         </article>
         <article>
-          <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v10H3z"/><path d="M3 11h18"/><path d="M7 7V5h10v2"/></svg></div>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v10h-11zM13.5 10h4l3 3.200v3.300h-7"/><circle cx="7" cy="17.5" r="1.800"/><circle cx="17" cy="17.5" r="1.800"/></svg></span>
           <h3>Gestione</h3>
           <p>Collegamento al fornitore, ordini, spedizioni e pagamenti, social del negozio.</p>
         </article>
@@ -454,9 +460,9 @@ details p{padding:0 44px 22px 0}
       <span class="eyebrow">Il percorso</span>
       <h2 class="rv">Come funziona</h2>
       <ol class="rv steps three">
-        <li><p><b>Ci mandate il link</b> del vostro store su WhatsApp.</p></li>
-        <li><p><b>Vi scriviamo gratis</b> i 3 interventi che faremmo per primi.</p></li>
-        <li><p><b>Ci pensiamo noi</b>, a 99 € al mese, senza vincoli: potete smettere quando volete.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.660 0l3-3a4 4 0 0 0-5.660-5.660l-1.200 1.200"/><path d="M14 10a4 4 0 0 0-5.660 0l-3 3a4 4 0 0 0 5.660 5.660l1.200-1.200"/></svg></span><p><b>Ci mandate il link</b> del vostro store su WhatsApp.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6.5h10M10 12h10M10 17.5h10M4 6.5l1.200 1.200 2-2.200M4 12l1.200 1.200 2-2.200M4 17.5l1.200 1.200 2-2.200"/></svg></span><p><b>Vi scriviamo gratis</b> i 3 interventi che faremmo per primi.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.4l2.3 10.5h9.7L19.5 7.5H6.4"/><circle cx="9.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg></span><p><b>Ci pensiamo noi</b>, a 99 € al mese, senza vincoli: potete smettere quando volete.</p></li>
       </ol>
     </div>
   </section>
