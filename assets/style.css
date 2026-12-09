@@ -1,15 +1,13 @@
 /* Sito Già Pronto – foglio della pagina /privacy/ (la home e /e-commerce/ hanno il CSS inline) */
-@font-face{font-family:"Manrope";src:url(fonts/manrope.woff2) format("woff2");font-weight:300 800;font-display:swap}
-@font-face{font-family:"Inter";src:url(fonts/inter.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--night:#0b0c0f;--line:rgba(255,255,255,.09);--ink:#f3f2ee;--muted:#9b9ea8;--amber:#dcb878}
+@font-face{font-family:"Space Grotesk";src:url(fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{--royal:#0132cc;--ink-2:#2748d4;--cyan-ink:#0086c4;--ice:#e0ffff}
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;background:var(--night)}
-body{margin:0;background:var(--night);color:var(--ink);font:400 17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--amber)}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
-h1,h2{font-family:"Manrope","Inter",sans-serif;font-weight:600;line-height:1.1;letter-spacing:-.035em;margin:0}
-p,li{color:var(--muted)}
-.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
-.topbar{position:sticky;top:0;z-index:50;background:rgba(11,12,15,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.topbar-in{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font:700 1.08rem/1 "Manrope","Inter",sans-serif;text-decoration:none;color:var(--ink)}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(180deg,var(--ice) 0%,#fff 60%) no-repeat #fff;color:var(--royal);font:400 1.08rem/1.6 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--cyan-ink);font-weight:700}
+:focus-visible{outline:3px solid var(--cyan-ink);outline-offset:3px;border-radius:8px}
+h1,h2{font-weight:700;line-height:1.05;letter-spacing:-.035em;margin:0}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.topbar{position:sticky;top:0;z-index:50;padding:14px 0}
+.topbar-in{display:flex;align-items:center;min-height:58px;padding:0 24px;background:rgba(255,255,255,.95);border-radius:999px;box-shadow:0 20px 50px -26px rgba(1,50,204,.55)}
+.logo{font:700 1.08rem/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.03em;text-decoration:none;color:var(--royal)}
